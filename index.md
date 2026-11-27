@@ -43,7 +43,7 @@ This blog is based on github pages, comments are welcome through github issues :
     * #### [mem initialization](./kernel/cloud-hypervisor/mem.md)
     * #### [device initialization](./kernel/cloud-hypervisor/device.md)
     * #### [fs initialization](./kernel/cloud-hypervisor/fs.md)
-* ### [FUSE subsystem tutorial / FUSE 子系统教程](./kernel/FUSE/fuse.md)
+* ### [FUSE subsystem tutorial / FUSE 子系统教程 by AI (注：这一章由AI生成供个人学习使用未进行正确性准确性验证)](./kernel/FUSE/fuse.md)
     * #### [中文目录](./kernel/FUSE/zh/index.md)
         * ##### 第一章：FUSE 子系统设计
             * [1.1 边界、分层与端到端架构](./kernel/FUSE/zh/chapter-1-design/01-boundary-and-architecture.md)
